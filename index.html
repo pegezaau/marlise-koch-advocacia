@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Marlise Koch | Advocacia em Cascavel</title>
+<meta name="description" content="Dra. Marlise Koch, OAB/PR 118.860. Família, trabalhista, inventários, previdenciário e bancário em Cascavel/PR. Atendimento presencial e online em todo o Brasil.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#FAF6EE; --creme2:#F3EBDB; --marinho:#16283F; --marinho2:#1E3A5C;
+  --dourado:#B98A2F; --dourado2:#C9A24B; --texto:#2A2A26; --suave:#5C5A52;
+  --branco:#FFFFFF; --linha:#E4D9C4; --verde:#1FA855;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--creme);color:var(--texto);line-height:1.6}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;color:var(--marinho)}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;font-weight:800;color:var(--dourado)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--verde);color:#fff;font-weight:800;
+  padding:.95rem 1.7rem;border-radius:999px;text-decoration:none;font-size:1rem;box-shadow:0 10px 24px rgba(31,168,85,.28);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:transparent;color:var(--marinho);box-shadow:inset 0 0 0 2px var(--marinho)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.hd{padding-top:14px;padding-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--marinho)}
+.mono{width:46px;height:46px;border-radius:12px;background:var(--marinho);color:var(--dourado2);
+  font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:1.05rem;display:flex;align-items:center;justify-content:center;flex:none}
+.brand b{font-family:'Fraunces',Georgia,serif;font-size:1.12rem;display:block;line-height:1.2}
+.brand span{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--dourado);font-weight:800}
+nav{display:flex;gap:26px;align-items:center}
+nav a{color:var(--marinho);text-decoration:none;font-weight:700;font-size:.95rem}
+nav a.wa{background:var(--verde);color:#fff;padding:.6rem 1.15rem;border-radius:999px}
+.menu-btn{display:none;background:none;border:2px solid var(--marinho);color:var(--marinho);border-radius:10px;
+  padding:.45rem .9rem;font-weight:800;font-family:inherit;cursor:pointer;flex:none}
+/* hero */
+.hero{padding:64px 0 56px;background:linear-gradient(160deg,var(--creme) 55%,var(--creme2))}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem);margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--dourado)}
+.hero p.lead{font-size:1.13rem;color:var(--suave);max-width:34rem}
+.provas{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px}
+.provas span{background:#fff;border:1px solid var(--linha);border-radius:999px;padding:.45rem 1rem;font-weight:700;font-size:.88rem;color:var(--marinho)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero-foto{position:relative}
+.arco{border-radius:999px 999px 24px 24px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 50px rgba(22,40,63,.18)}
+.citacao{margin-top:22px;background:var(--marinho);color:#F5EDDA;border-radius:18px;padding:22px 26px}
+.citacao p{font-family:'Fraunces',Georgia,serif;font-size:1.18rem;line-height:1.4}
+.citacao small{display:block;margin-top:8px;color:var(--dourado2);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem}
+/* dor */
+section{padding:72px 0}
+.sec-head{max-width:42rem;margin-bottom:40px}
+.sec-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin:12px 0 12px}
+.sec-head p{color:var(--suave);font-size:1.05rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:20px;padding:28px}
+.card .num{font-family:'Fraunces',Georgia,serif;color:var(--dourado);font-size:1.5rem;font-weight:700}
+.card h3{font-size:1.18rem;margin:10px 0 8px}
+.card p{color:var(--suave);font-size:.98rem}
+/* áreas */
+.areas{background:#fff;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.area{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:center;padding:24px 6px;border-bottom:1px solid var(--linha)}
+.area:last-of-type{border-bottom:none}
+.area .n{font-family:'Fraunces',Georgia,serif;font-size:1.6rem;color:var(--dourado2);font-weight:700}
+.area h3{font-size:1.25rem;margin-bottom:4px}
+.area p{color:var(--suave);max-width:38rem}
+.area a{color:var(--verde);font-weight:800;text-decoration:none;white-space:nowrap}
+/* como funciona */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.passo{background:var(--creme2);border-radius:20px;padding:26px}
+.passo .num{width:40px;height:40px;border-radius:50%;background:var(--marinho);color:var(--dourado2);
+  display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:14px}
+.passo h3{font-size:1.05rem;margin-bottom:6px}
+.passo p{color:var(--suave);font-size:.95rem}
+/* sobre */
+.sobre-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:center}
+.sobre h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin:12px 0 16px}
+.sobre p{color:var(--suave);margin-bottom:14px;font-size:1.03rem}
+.check{list-style:none;margin:20px 0 28px;display:grid;gap:10px}
+.check li{padding-left:32px;position:relative;font-weight:600;color:var(--marinho)}
+.check li::before{content:"✓";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;
+  background:var(--dourado2);color:#fff;font-size:.8rem;display:flex;align-items:center;justify-content:center;font-weight:800}
+/* diferenciais */
+.faixa{background:var(--marinho);color:#F5EDDA}
+.faixa h2{color:#fff}
+.faixa .sec-head p{color:#C9D4E4}
+.difs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dif{border:1px solid rgba(201,162,75,.45);border-radius:20px;padding:28px}
+.dif h3{color:var(--dourado2);font-size:1.18rem;margin-bottom:8px}
+.dif p{color:#D8E0EC;font-size:.98rem}
+/* cta + contato */
+.cta-final{text-align:center}
+.cta-final h2{font-size:clamp(1.8rem,3.6vw,2.6rem);max-width:36rem;margin:12px auto 14px}
+.cta-final p{color:var(--suave);max-width:34rem;margin:0 auto 28px}
+.contato{background:#fff;border-top:1px solid var(--linha)}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.info{list-style:none;display:grid;gap:16px;margin-top:24px}
+.info li{display:flex;gap:14px;align-items:flex-start}
+.info .ic{width:42px;height:42px;flex:none;border-radius:12px;background:var(--creme2);display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.info b{display:block;color:var(--marinho)}
+.info span,.info a{color:var(--suave);text-decoration:none}
+form{background:var(--creme);border:1px solid var(--linha);border-radius:22px;padding:30px;display:grid;gap:16px}
+form label{font-weight:700;color:var(--marinho);font-size:.92rem;display:grid;gap:6px}
+form input,form select,form textarea{font-family:inherit;font-size:1rem;padding:.8rem 1rem;border:1px solid var(--linha);
+  border-radius:12px;background:#fff;color:var(--texto);width:100%}
+form button{border:none;cursor:pointer;justify-content:center;font-family:inherit}
+footer{background:var(--marinho);color:#C9D4E4;padding:36px 0;font-size:.92rem}
+.foot{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+footer b{color:#fff;font-family:'Fraunces',Georgia,serif}
+footer a{color:var(--dourado2);text-decoration:none;font-weight:700}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;
+  background:var(--verde);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-size:1.7rem;text-decoration:none;box-shadow:0 14px 30px rgba(31,168,85,.4)}
+@media(max-width:900px){
+  .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr}
+  .cards,.difs{grid-template-columns:1fr}
+  .passos{grid-template-columns:1fr 1fr}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--creme);
+    flex-direction:column;align-items:flex-start;padding:18px 24px 24px;border-bottom:1px solid var(--linha);gap:16px}
+  nav.open{display:flex}
+  .menu-btn{display:block}
+  .brand b{font-size:1rem;white-space:normal}
+  .area{grid-template-columns:48px 1fr}
+  .area a{grid-column:2}
+  section{padding:52px 0}
+}
+@media(max-width:520px){.passos{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#">
+      <span class="mono">MK</span>
+      <span><b>Dra. Marlise Koch</b><span>Escudo Jurídico · Cascavel/PR</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰ Menu</button>
+    <nav id="nav">
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <a class="wa" href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Advocacia e Consultoria Jurídica · Cascavel/PR</p>
+        <h1>Protegendo seus direitos. <em>Garantindo sua tranquilidade.</em></h1>
+        <p class="lead">Família, trabalhista, inventários, previdenciário e bancário. Você conta o seu caso pelo WhatsApp e recebe uma análise clara dos próximos passos, sem juridiquês.</p>
+        <div class="provas">
+          <span>OAB/PR 118.860</span>
+          <span>Escudo Jurídico</span>
+          <span>Presencial em Cascavel</span>
+          <span>Online em todo o Brasil</span>
+        </div>
+        <div class="hero-ctas">
+          <a class="btn" href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+          <a class="btn alt" href="#areas">Ver áreas de atuação</a>
+        </div>
+      </div>
+      <div class="hero-foto">
+        <div class="arco"><img src="foto-marlise.svg" alt="Dra. Marlise Koch, advogada em Cascavel" width="720" height="960"></div>
+        <div class="citacao">
+          <p>“Advocacia com propósito. Justiça, ética, compromisso e resultados.”</p>
+          <small>Escudo Jurídico · Marlise Koch</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Quando procurar ajuda</p>
+        <h2>Situações que pedem orientação jurídica</h2>
+        <p>Se você se reconhece em alguma destas situações, vale conversar antes de assinar, pagar ou desistir de um direito.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="num">01</div>
+          <h3>Pensão, divórcio e família</h3>
+          <p>Questões de família mexem com a rotina e com o bolso. Entender seus direitos cedo evita acordos prejudiciais e conflitos maiores depois.</p>
+        </div>
+        <div class="card">
+          <div class="num">02</div>
+          <h3>Benefício negado pelo INSS</h3>
+          <p>Aposentadoria, auxílio ou BPC/LOAS negados não significam o fim do caminho. Muitas negativas podem ser revistas com a documentação certa.</p>
+        </div>
+        <div class="card">
+          <div class="num">03</div>
+          <h3>Dívida e juros do banco</h3>
+          <p>Contratos com juros abusivos e cobranças que não param podem ser revisados. Antes de renegociar no escuro, entenda o que você realmente deve.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Áreas de atuação</p>
+        <h2>Em que posso ajudar você</h2>
+        <p>Atuação em diversas áreas do direito, com atendimento humanizado e estratégia para cada caso.</p>
+      </div>
+
+      <div class="area">
+        <div class="n">01</div>
+        <div><h3>Pensão alimentícia e divórcio</h3><p>Soluções jurídicas para proteger sua família e seus direitos, com escuta e condução responsável do processo.</p></div>
+        <a href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20pens%C3%A3o%20ou%20div%C3%B3rcio." target="_blank" rel="noopener">Perguntar →</a>
+      </div>
+      <div class="area">
+        <div class="n">02</div>
+        <div><h3>Direitos do trabalhador</h3><p>Defesa dos seus direitos com estratégia e compromisso, do cálculo das verbas à ação trabalhista.</p></div>
+        <a href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20direitos%20trabalhistas." target="_blank" rel="noopener">Perguntar →</a>
+      </div>
+      <div class="area">
+        <div class="n">03</div>
+        <div><h3>Inventários</h3><p>Agilidade e segurança para resolver questões patrimoniais e a partilha de bens da família.</p></div>
+        <a href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20um%20invent%C3%A1rio." target="_blank" rel="noopener">Perguntar →</a>
+      </div>
+      <div class="area">
+        <div class="n">04</div>
+        <div><h3>Previdenciário (INSS)</h3><p>Aposentadorias, benefícios e revisões para você receber o que é seu por direito.</p></div>
+        <a href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Tenho%20d%C3%BAvidas%20sobre%20um%20benef%C3%ADcio%20do%20INSS." target="_blank" rel="noopener">Perguntar →</a>
+      </div>
+      <div class="area">
+        <div class="n">05</div>
+        <div><h3>Advocacia bancária (revisão de juros)</h3><p>Revisão de contratos e juros abusivos. Mais justiça para o seu bolso.</p></div>
+        <a href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Quero%20revisar%20juros%20de%20um%20contrato%20com%20o%20banco." target="_blank" rel="noopener">Perguntar →</a>
+      </div>
+
+      <p style="margin-top:28px"><a class="btn" href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Falar com a Dra. Marlise</a></p>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Como funciona</p>
+        <h2>Do primeiro contato à estratégia do caso</h2>
+        <p>Um caminho simples para você sair da dúvida e saber exatamente onde está.</p>
+      </div>
+      <div class="passos">
+        <div class="passo"><div class="num">1</div><h3>Mensagem no WhatsApp</h3><p>Você conta a situação com suas palavras, sem compromisso.</p></div>
+        <div class="passo"><div class="num">2</div><h3>Análise de viabilidade</h3><p>Seus documentos e o seu caso são analisados com atenção.</p></div>
+        <div class="passo"><div class="num">3</div><h3>Estratégia clara</h3><p>Você entende os caminhos possíveis, prazos e próximos passos.</p></div>
+        <div class="passo"><div class="num">4</div><h3>Acompanhamento</h3><p>Atendimento humanizado, presencial em Cascavel ou online.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre" style="padding-top:0">
+    <div class="wrap sobre-grid">
+      <div class="arco"><img src="foto-marlise.svg" alt="Dra. Marlise Koch, advogada em Cascavel" width="720" height="960" loading="lazy"></div>
+      <div>
+        <p class="eyebrow">Sobre</p>
+        <h2>Olá, sou a Dra. Marlise Koch</h2>
+        <p>Advogada em Cascavel/PR, à frente do Escudo Jurídico, Advocacia e Consultoria Jurídica. Atuo em diversas áreas do direito para que você não precise procurar um profissional diferente para cada problema.</p>
+        <p>Meu compromisso é unir estratégia e atendimento humanizado: você entende o seu caso, sabe o que esperar e é acompanhado em cada etapa.</p>
+        <ul class="check">
+          <li>OAB/PR 118.860</li>
+          <li>Família, trabalhista, inventários, INSS e bancário</li>
+          <li>Atendimento presencial em Cascavel/PR</li>
+          <li>Atendimento online em todo o Brasil</li>
+        </ul>
+        <a class="btn" href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Começar a conversa</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Diferenciais</p>
+        <h2>Um escudo para os seus direitos</h2>
+        <p>Justiça, ética, compromisso e resultados, do primeiro atendimento à conclusão do caso.</p>
+      </div>
+      <div class="difs">
+        <div class="dif"><h3>Análise de viabilidade</h3><p>Antes de qualquer medida, o seu caso é estudado para indicar o caminho com mais chance de resultado.</p></div>
+        <div class="dif"><h3>Atendimento humanizado</h3><p>Você fala diretamente com a advogada, com escuta, clareza e respeito pelo seu momento.</p></div>
+        <div class="dif"><h3>Assessoria e consultoria</h3><p>Orientação jurídica contínua para você decidir com segurança, dentro e fora do processo.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="wrap">
+      <p class="eyebrow">Primeiro passo</p>
+      <h2>Conte o seu caso e entenda seus direitos</h2>
+      <p>Uma conversa pelo WhatsApp já ajuda a enxergar os caminhos. Sem compromisso e com sigilo profissional.</p>
+      <a class="btn" href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Falar no WhatsApp agora</a>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+    <div class="wrap contato-grid">
+      <div>
+        <p class="eyebrow">Contato</p>
+        <h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem);margin:12px 0">Fale com a Dra. Marlise</h2>
+        <p style="color:var(--suave)">Preencha o formulário ao lado ou chame direto no WhatsApp. A mensagem chega organizada e a resposta é pessoal.</p>
+        <ul class="info">
+          <li><span class="ic">💬</span><div><b>WhatsApp</b><a href="https://wa.me/5545998426869" target="_blank" rel="noopener">(45) 99842-6869</a></div></li>
+          <li><span class="ic">📍</span><div><b>Atendimento</b><span>Presencial em Cascavel/PR e online em todo o Brasil</span></div></li>
+          <li><span class="ic">✉️</span><div><b>E-mail</b><a href="mailto:adv.marlisekoch@gmail.com">adv.marlisekoch@gmail.com</a></div></li>
+          <li><span class="ic">📷</span><div><b>Instagram</b><a href="https://www.instagram.com/mk.marliseadv" target="_blank" rel="noopener">@mk.marliseadv</a></div></li>
+          <li><span class="ic">⚖️</span><div><b>Registro profissional</b><span>OAB/PR 118.860</span></div></li>
+        </ul>
+      </div>
+      <form id="formContato">
+        <label>Seu nome
+          <input type="text" id="fNome" placeholder="Como posso te chamar?" required>
+        </label>
+        <label>Assunto
+          <select id="fAssunto">
+            <option>Pensão alimentícia e divórcio</option>
+            <option>Direitos do trabalhador</option>
+            <option>Inventário</option>
+            <option>Previdenciário (INSS)</option>
+            <option>Advocacia bancária (revisão de juros)</option>
+            <option>Outro assunto</option>
+          </select>
+        </label>
+        <label>Formato preferido
+          <select id="fFormato">
+            <option>Online</option>
+            <option>Presencial em Cascavel</option>
+            <option>Ainda não sei</option>
+          </select>
+        </label>
+        <label>Mensagem (opcional)
+          <textarea id="fMsg" rows="3" placeholder="Conte um pouco da sua situação"></textarea>
+        </label>
+        <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><b>Dra. Marlise Koch</b> · Escudo Jurídico · OAB/PR 118.860 · Cascavel/PR</div>
+    <div><a href="https://wa.me/5545998426869" target="_blank" rel="noopener">WhatsApp (45) 99842-6869</a> · <a href="https://www.instagram.com/mk.marliseadv" target="_blank" rel="noopener">@mk.marliseadv</a></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">💬</a>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',function(){
+  document.getElementById('nav').classList.toggle('open');
+});
+document.querySelectorAll('#nav a').forEach(function(a){
+  a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open');});
+});
+document.getElementById('formContato').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nome=document.getElementById('fNome').value.trim();
+  var assunto=document.getElementById('fAssunto').value;
+  var formato=document.getElementById('fFormato').value;
+  var msg=document.getElementById('fMsg').value.trim();
+  var texto='Olá, Dra. Marlise, tudo bem? Meu nome é '+nome+'. Assunto: '+assunto+'. Formato preferido: '+formato+'.';
+  if(msg){texto+=' Mensagem: '+msg;}
+  window.open('https://wa.me/5545998426869?text='+encodeURIComponent(texto),'_blank');
+});
+</script>
+</body>
+</html>
