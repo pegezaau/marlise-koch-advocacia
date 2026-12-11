@@ -52,6 +52,18 @@ nav a.wa{background:var(--verde);color:#fff;padding:.6rem 1.15rem;border-radius:
 .citacao{margin-top:22px;background:var(--marinho);color:#F5EDDA;border-radius:18px;padding:22px 26px}
 .citacao p{font-family:'Fraunces',Georgia,serif;font-size:1.18rem;line-height:1.4}
 .citacao small{display:block;margin-top:8px;color:var(--dourado2);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem}
+/* hero foto recortada (rembg) sobre arco */
+.hero-foto{max-width:440px;margin:0 auto;width:100%}
+.hero-foto-visual{position:relative}
+.hero-foto .arco{position:absolute;inset:6% 4% 0 4%;border:none;overflow:visible;box-shadow:none;
+  border-radius:999px 999px 28px 28px;background:linear-gradient(180deg,var(--marinho2),var(--marinho))}
+.hero-foto .anel{position:absolute;inset:2.5% 0 0 0;border-radius:999px 999px 32px 32px;
+  border:2px solid var(--dourado2);opacity:.55;pointer-events:none}
+.hero-foto img{position:relative;display:block;width:88%;height:auto;margin:0 auto;padding-top:7%;
+  filter:drop-shadow(0 24px 34px rgba(22,40,63,.28))}
+.brand .mono{font-size:1.05rem;letter-spacing:normal;text-transform:none;color:var(--dourado2);font-weight:700}
+.brand b{color:var(--marinho);letter-spacing:normal;text-transform:none}
+.sobre .arco img{width:100%;height:auto}
 /* dor */
 section{padding:72px 0}
 .sec-head{max-width:42rem;margin-bottom:40px}
@@ -130,6 +142,18 @@ footer a{color:var(--dourado2);text-decoration:none;font-weight:700}
   section{padding:52px 0}
 }
 @media(max-width:520px){.passos{grid-template-columns:1fr}}
+/* reveal on scroll (sem CDN) */
+.js .reveal,.js .reveal-grupo>*{opacity:0;transform:translateY(26px);
+  transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .reveal.visivel,.js .reveal-grupo.visivel>*{opacity:1;transform:none}
+.js .reveal-grupo.visivel>*:nth-child(2){transition-delay:.09s}
+.js .reveal-grupo.visivel>*:nth-child(3){transition-delay:.18s}
+.js .reveal-grupo.visivel>*:nth-child(4){transition-delay:.27s}
+.js .reveal-grupo.visivel>*:nth-child(5){transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){
+  .js .reveal,.js .reveal-grupo>*{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body>
@@ -169,8 +193,12 @@ footer a{color:var(--dourado2);text-decoration:none;font-weight:700}
           <a class="btn alt" href="#areas">Ver áreas de atuação</a>
         </div>
       </div>
-      <div class="hero-foto">
-        <div class="arco"><img src="foto-marlise.svg" alt="Dra. Marlise Koch, advogada em Cascavel" width="720" height="960"></div>
+      <div class="hero-foto reveal">
+        <div class="hero-foto-visual">
+          <div class="arco" aria-hidden="true"></div>
+          <div class="anel" aria-hidden="true"></div>
+          <img src="foto-recortada.svg" alt="Dra. Marlise Koch, advogada em Cascavel" width="720" height="960">
+        </div>
         <div class="citacao">
           <p>“Advocacia com propósito. Justiça, ética, compromisso e resultados.”</p>
           <small>Escudo Jurídico · Marlise Koch</small>
@@ -181,12 +209,12 @@ footer a{color:var(--dourado2);text-decoration:none;font-weight:700}
 
   <section>
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">Quando procurar ajuda</p>
         <h2>Situações que pedem orientação jurídica</h2>
         <p>Se você se reconhece em alguma destas situações, vale conversar antes de assinar, pagar ou desistir de um direito.</p>
       </div>
-      <div class="cards">
+      <div class="cards reveal-grupo">
         <div class="card">
           <div class="num">01</div>
           <h3>Pensão, divórcio e família</h3>
@@ -208,33 +236,33 @@ footer a{color:var(--dourado2);text-decoration:none;font-weight:700}
 
   <section class="areas" id="areas">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">Áreas de atuação</p>
         <h2>Em que posso ajudar você</h2>
         <p>Atuação em diversas áreas do direito, com atendimento humanizado e estratégia para cada caso.</p>
       </div>
 
-      <div class="area">
+      <div class="area reveal">
         <div class="n">01</div>
         <div><h3>Pensão alimentícia e divórcio</h3><p>Soluções jurídicas para proteger sua família e seus direitos, com escuta e condução responsável do processo.</p></div>
         <a href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20pens%C3%A3o%20ou%20div%C3%B3rcio." target="_blank" rel="noopener">Perguntar →</a>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <div class="n">02</div>
         <div><h3>Direitos do trabalhador</h3><p>Defesa dos seus direitos com estratégia e compromisso, do cálculo das verbas à ação trabalhista.</p></div>
         <a href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20direitos%20trabalhistas." target="_blank" rel="noopener">Perguntar →</a>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <div class="n">03</div>
         <div><h3>Inventários</h3><p>Agilidade e segurança para resolver questões patrimoniais e a partilha de bens da família.</p></div>
         <a href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20um%20invent%C3%A1rio." target="_blank" rel="noopener">Perguntar →</a>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <div class="n">04</div>
         <div><h3>Previdenciário (INSS)</h3><p>Aposentadorias, benefícios e revisões para você receber o que é seu por direito.</p></div>
         <a href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Tenho%20d%C3%BAvidas%20sobre%20um%20benef%C3%ADcio%20do%20INSS." target="_blank" rel="noopener">Perguntar →</a>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <div class="n">05</div>
         <div><h3>Advocacia bancária (revisão de juros)</h3><p>Revisão de contratos e juros abusivos. Mais justiça para o seu bolso.</p></div>
         <a href="https://wa.me/5545998426869?text=Ol%C3%A1%2C%20Dra.%20Marlise%2C%20tudo%20bem%3F%20Quero%20revisar%20juros%20de%20um%20contrato%20com%20o%20banco." target="_blank" rel="noopener">Perguntar →</a>
@@ -246,12 +274,12 @@ footer a{color:var(--dourado2);text-decoration:none;font-weight:700}
 
   <section id="como-funciona">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">Como funciona</p>
         <h2>Do primeiro contato à estratégia do caso</h2>
         <p>Um caminho simples para você sair da dúvida e saber exatamente onde está.</p>
       </div>
-      <div class="passos">
+      <div class="passos reveal-grupo">
         <div class="passo"><div class="num">1</div><h3>Mensagem no WhatsApp</h3><p>Você conta a situação com suas palavras, sem compromisso.</p></div>
         <div class="passo"><div class="num">2</div><h3>Análise de viabilidade</h3><p>Seus documentos e o seu caso são analisados com atenção.</p></div>
         <div class="passo"><div class="num">3</div><h3>Estratégia clara</h3><p>Você entende os caminhos possíveis, prazos e próximos passos.</p></div>
@@ -261,7 +289,7 @@ footer a{color:var(--dourado2);text-decoration:none;font-weight:700}
   </section>
 
   <section class="sobre" id="sobre" style="padding-top:0">
-    <div class="wrap sobre-grid">
+    <div class="wrap sobre-grid reveal">
       <div class="arco"><img src="foto-marlise.svg" alt="Dra. Marlise Koch, advogada em Cascavel" width="720" height="960" loading="lazy"></div>
       <div>
         <p class="eyebrow">Sobre</p>
@@ -281,12 +309,12 @@ footer a{color:var(--dourado2);text-decoration:none;font-weight:700}
 
   <section class="faixa">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">Diferenciais</p>
         <h2>Um escudo para os seus direitos</h2>
         <p>Justiça, ética, compromisso e resultados, do primeiro atendimento à conclusão do caso.</p>
       </div>
-      <div class="difs">
+      <div class="difs reveal-grupo">
         <div class="dif"><h3>Análise de viabilidade</h3><p>Antes de qualquer medida, o seu caso é estudado para indicar o caminho com mais chance de resultado.</p></div>
         <div class="dif"><h3>Atendimento humanizado</h3><p>Você fala diretamente com a advogada, com escuta, clareza e respeito pelo seu momento.</p></div>
         <div class="dif"><h3>Assessoria e consultoria</h3><p>Orientação jurídica contínua para você decidir com segurança, dentro e fora do processo.</p></div>
@@ -295,7 +323,7 @@ footer a{color:var(--dourado2);text-decoration:none;font-weight:700}
   </section>
 
   <section class="cta-final">
-    <div class="wrap">
+    <div class="wrap reveal">
       <p class="eyebrow">Primeiro passo</p>
       <h2>Conte o seu caso e entenda seus direitos</h2>
       <p>Uma conversa pelo WhatsApp já ajuda a enxergar os caminhos. Sem compromisso e com sigilo profissional.</p>
@@ -304,7 +332,7 @@ footer a{color:var(--dourado2);text-decoration:none;font-weight:700}
   </section>
 
   <section class="contato" id="contato">
-    <div class="wrap contato-grid">
+    <div class="wrap contato-grid reveal">
       <div>
         <p class="eyebrow">Contato</p>
         <h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem);margin:12px 0">Fale com a Dra. Marlise</h2>
@@ -373,6 +401,21 @@ document.getElementById('formContato').addEventListener('submit',function(e){
   if(msg){texto+=' Mensagem: '+msg;}
   window.open('https://wa.me/5545998426869?text='+encodeURIComponent(texto),'_blank');
 });
+document.documentElement.classList.add('js');
+(function(){
+  var alvos=document.querySelectorAll('.reveal,.reveal-grupo');
+  if(!('IntersectionObserver' in window)||
+     window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    alvos.forEach(function(el){el.classList.add('visivel')});
+    return;
+  }
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('visivel');io.unobserve(e.target)}
+    });
+  },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  alvos.forEach(function(el){io.observe(el)});
+})();
 </script>
 </body>
 </html>
